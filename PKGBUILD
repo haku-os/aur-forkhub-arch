@@ -1,7 +1,7 @@
 pkgname=forkhub
 pkgver=0.1.0
 pkgrel=1
-_commit='REPLACE_WITH_UPSTREAM_COMMIT'
+_commit='63afc493a622c2f8abdbb243807568add24b1ee3'
 pkgdesc='Declarative CLI and systemd timer for auditing and syncing Git repository/fork fleets'
 arch=('any')
 url='https://github.com/haku-os/aur-forkhub'
@@ -36,7 +36,7 @@ backup=(
 source=(
   "${pkgname}-${_commit}.tar.gz::${url}/archive/${_commit}.tar.gz"
 )
-sha256sums=('SKIP')
+sha256sums=('6392317e930f123e51852239d8559db23618b222a135f0735d48a90635e1c46e')
 
 package() {
   local source_dir="${srcdir}/aur-${pkgname}-${_commit}"

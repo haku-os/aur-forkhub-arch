@@ -30,7 +30,7 @@ pkgbase = forkhub
 	backup = etc/forkhub/repos.d/rvim.conf
 	backup = etc/forkhub/repos.d/skills.conf
 	backup = etc/forkhub/repos.d/wallpaper-collection.conf
-	source = forkhub-REPLACE_WITH_UPSTREAM_COMMIT.tar.gz::https://github.com/haku-os/aur-forkhub/archive/REPLACE_WITH_UPSTREAM_COMMIT.tar.gz
-	sha256sums = SKIP
+	source = forkhub-63afc493a622c2f8abdbb243807568add24b1ee3.tar.gz::https://github.com/haku-os/aur-forkhub/archive/63afc493a622c2f8abdbb243807568add24b1ee3.tar.gz
+	sha256sums = 6392317e930f123e51852239d8559db23618b222a135f0735d48a90635e1c46e
 
 pkgname = forkhub
