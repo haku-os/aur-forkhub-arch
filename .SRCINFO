@@ -1,6 +1,6 @@
 pkgbase = forkhub
 	pkgdesc = Declarative CLI and systemd timer for auditing and syncing Git repository/fork fleets
-	pkgver = 0.1.3
+	pkgver = 0.2.0
 	pkgrel = 1
 	url = https://github.com/haku-os/aur-forkhub
 	arch = any
@@ -30,7 +30,7 @@ pkgbase = forkhub
 	backup = etc/forkhub/repos.d/rvim.conf
 	backup = etc/forkhub/repos.d/skills.conf
 	backup = etc/forkhub/repos.d/wallpaper-collection.conf
-	source = forkhub-723d8be7ae4db833918a1aef111505f5a64fee20.tar.gz::https://github.com/haku-os/aur-forkhub/archive/723d8be7ae4db833918a1aef111505f5a64fee20.tar.gz
-	sha256sums = 41cdf4d031ba46171bcd529007f91ae1a922ba7c7235c54036c502afe32055ad
+	source = forkhub-410d9d62062576d484c105336b47fcbf0d268059.tar.gz::https://github.com/haku-os/aur-forkhub/archive/410d9d62062576d484c105336b47fcbf0d268059.tar.gz
+	sha256sums = 1533f2dcca021a1872acbff9c26d644ac0cdf7063b403124e9cfdad53da0e89c
 
 pkgname = forkhub
