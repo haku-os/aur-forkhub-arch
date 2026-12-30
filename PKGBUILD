@@ -1,10 +1,10 @@
 pkgname=forkhub
 pkgver=0.2.0
-pkgrel=1
-_commit='410d9d62062576d484c105336b47fcbf0d268059'
+pkgrel=2
+_commit='80ff8cb36295552cfb9a3f49b2f7514812f19024'
 pkgdesc='Declarative CLI and systemd timer for auditing and syncing Git repository/fork fleets'
 arch=('any')
-url='https://github.com/haku-os/aur-forkhub'
+url='https://github.com/robert-flo/aur-forkhub'
 license=('MIT')
 options=('!debug')
 depends=('bash' 'git' 'systemd')
@@ -36,7 +36,7 @@ backup=(
 source=(
   "${pkgname}-${_commit}.tar.gz::${url}/archive/${_commit}.tar.gz"
 )
-sha256sums=('1533f2dcca021a1872acbff9c26d644ac0cdf7063b403124e9cfdad53da0e89c')
+sha256sums=('026f29b0714d492849e4b1e3c32b7d71eaab5b0ab18f490a7ad889457d0802e0')
 
 package() {
   local source_dir="${srcdir}/aur-${pkgname}-${_commit}"
